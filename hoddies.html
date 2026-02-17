@@ -1,0 +1,626 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HODDIES--SONTASH KUMAR</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kedebideri:wght@400;500;600;700;800;900&family=Oswald:wght@200..700&family=Ovo&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      .footer-section {
+        background: #f5f5f5;
+      }
+
+      .footer-title {
+        font-weight: 600;
+        margin-bottom: 15px;
+      }
+
+      .footer-link {
+        color: #555;
+        text-decoration: none;
+        font-size: 14px;
+        margin-bottom: 8px;
+        transition: 0.3s;
+      }
+
+      .footer-link:hover {
+        color: #000;
+        padding-left: 5px;
+      }
+
+      .footer-logo {
+        max-width: 120px;
+      }
+
+      .pay-img {
+        width: 60px;
+        background: #fff;
+        padding: 5px;
+        border-radius: 6px;
+      }
+
+      .social-icon {
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .social-icon:hover {
+        color: #000;
+        transform: scale(1.2);
+      }
+
+      /* buttons */
+      .layout-btn {
+        border: 1px solid #ccc;
+        background: #fff;
+        padding: 6px 14px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      .layout-btn:hover {
+        background: #000;
+        color: #fff;
+      }
+
+      .product-grid {
+        background: #fff;
+        padding: 10px;
+      }
+
+      .product-image {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .product-image img {
+        width: 100%;
+        transition: 0.4s;
+      }
+
+      .pic-2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        opacity: 0;
+      }
+
+      .product-image:hover .pic-2 {
+        opacity: 1;
+      }
+
+      .product-content {
+        text-align: center;
+        padding-top: 10px;
+      }
+
+      .title {
+        font-size: 16px;
+      }
+
+      .price {
+        color: red;
+        font-weight: bold;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+      }
+
+      .navbar,
+      button,
+      .btn {
+        font-family: "Poppins", sans-serif;
+      }
+
+      .footer-section {
+        background: #f5f5f5;
+      }
+
+      .footer-title {
+        font-weight: 600;
+        margin-bottom: 15px;
+      }
+
+      .footer-link {
+        color: #555;
+        text-decoration: none;
+        font-size: 14px;
+        margin-bottom: 8px;
+        transition: 0.3s;
+      }
+
+      .footer-link:hover {
+        color: #000;
+        padding-left: 5px;
+      }
+
+      .footer-logo {
+        max-width: 120px;
+      }
+
+      .pay-img {
+        width: 60px;
+        background: #fff;
+        padding: 5px;
+        border-radius: 6px;
+      }
+
+      .social-icon {
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .social-icon:hover {
+        color: #000;
+        transform: scale(1.2);
+      }
+
+      .wa-box {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        background: #fff;
+        padding: 10px;
+        border-radius: 90px;
+        border: 1px solid #e6e6e6;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        z-index: 9999;
+        transition: 0.3s;
+      }
+
+      .wa-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background: #25d366;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 26px;
+      }
+
+      .wa-box:hover {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-dark bg-dark px-3">
+      <button
+        class="menu-btn text-white fs-3 border-0 bg-transparent"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#sideMenu"
+      >
+        ☰
+      </button>
+
+      <div class="mx-auto text-center logo">
+        <a href="./index.html">
+          <img
+            src="https://santoshkumar.pk/cdn/shop/files/Logo_Png.png?v=1755980918&width=180"
+            class="img-fluid"
+            style="max-height: 40px"
+          />
+        </a>
+      </div>
+
+      <div class="d-flex gap-3 text-white fs-5 align-items-center">
+        <i class="fas fa-search"></i>
+
+        <i class="far fa-user d-none d-lg-block"></i>
+
+        <i class="far fa-heart d-none d-lg-block"></i>
+
+        <i class="fas fa-shopping-bag"></i>
+      </div>
+    </nav>
+
+    <div class="text-center my-4">
+      <button class="layout-btn" onclick="setGrid(6)">2</button>
+      <button class="layout-btn" onclick="setGrid(4)">3</button>
+      <button class="layout-btn" onclick="setGrid(3)">4</button>
+      <button class="layout-btn" onclick="setGrid(2)">6</button>
+    </div>
+
+    <div class="container">
+      <div class="row" id="productRow">
+        <!-- CARD START -->
+        <div class="product-col col-lg-3 col-md-4 col-sm-6 mb-4">
+          <div class="product-grid">
+            <div class="product-image rounded-4">
+              <a href="#" class="image">
+                <img
+                  class="pic-1"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32005BL-3.jpg?v=1738612492&width=700"
+                />
+
+                <img
+                  class="pic-2"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32005BL.jpg?v=1738612492&width=700"
+                />
+              </a>
+            </div>
+
+            <div class="product-content">
+              <h3 class="title">
+                <a class="text-decoration-none text-dark" href="#"
+                  >Black Zipper Hoodie</a
+                >
+              </h3>
+              <div class="price">
+                <span class="text-muted text-decoration-line-through"
+                  >Rs.3,990.00 </span
+                >Rs.1,995.00
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- CARD END -->
+
+        <div class="product-col col-lg-3 col-md-4 col-sm-6 mb-4">
+          <div class="product-grid">
+            <div class="product-image rounded-4">
+              <a href="#" class="image">
+                <img
+                  class="pic-1"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32002GR.jpg?v=1738614317&width=700"
+                />
+
+                <img
+                  class="pic-2"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32002GR-6.jpg?v=1738614318&width=700"
+                />
+              </a>
+            </div>
+
+            <div class="product-content">
+              <h3 class="title">
+                <a class="text-decoration-none text-dark" href="#"
+                  >Green Hoodie</a
+                >
+              </h3>
+              <div class="price">
+                <span class="text-muted text-decoration-line-through"
+                  >Rs.3,990.00 </span
+                >Rs.1,995.00
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- CARD END -->
+
+        <div class="product-col col-lg-3 col-md-4 col-sm-6 mb-4">
+          <div class="product-grid">
+            <div class="product-image rounded-4">
+              <a href="#" class="image">
+                <img
+                  class="pic-1"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32001WH.jpg?v=1738613263&width=700"
+                />
+
+                <img
+                  class="pic-2"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32001WH-7.jpg?v=1738613263&width=700"
+                />
+              </a>
+            </div>
+
+            <div class="product-content">
+              <h3 class="title">
+                <a class="text-decoration-none text-dark" href="#"
+                  >White Hoodie</a
+                >
+              </h3>
+              <div class="price">
+                <span class="text-muted text-decoration-line-through"
+                  >Rs.3,990.00 </span
+                >Rs.1,995.00
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- CARD END -->
+
+        <div class="product-col col-lg-3 col-md-4 col-sm-6 mb-4">
+          <div class="product-grid">
+            <div class="product-image rounded-4">
+              <a href="#" class="image">
+                <img
+                  class="pic-1"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32003BL.jpg?v=1738605921&width=700"
+                />
+
+                <img
+                  class="pic-2"
+                  src="https://santoshkumar.pk/cdn/shop/files/SK32003BL-2.jpg?v=1738605921&width=700"
+                />
+              </a>
+            </div>
+
+            <div class="product-content">
+              <h3 class="title">
+                <a class="text-decoration-none text-dark" href="#"
+                  >Golden & Black Hoodie</a
+                >
+              </h3>
+              <div class="price">
+                <span class="text-muted text-decoration-line-through"
+                  >Rs.3,990.00 </span
+                >Rs.1,995.00
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start fw-bold" tabindex="-1" id="sideMenu">
+      <div class="offcanvas-header border-bottom">
+        <h5 class="mb-0">MENU</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body p-0">
+        <!-- Simple Link -->
+        <a href="./new.html" class="text-dark text-decoration-none ms-3">
+          NEW IN
+        </a>
+
+        <!-- Expandable Item -->
+        <div class="border-bottom">
+          <div
+            class="d-flex justify-content-between align-items-center p-3"
+            data-bs-toggle="collapse"
+            data-bs-target="#exclusiveMenu"
+          >
+            EXCLUSIVE
+            <span>+</span>
+          </div>
+
+          <div class="collapse ps-4 pb-2" id="exclusiveMenu">
+            <a
+              href="./shalwar-qameez.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              SHALWAR QAMEEZ
+            </a>
+            <a
+              href="./kurta.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              KURTA
+            </a>
+            <a
+              href="./waiscoat.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              WAISCOAT
+            </a>
+            <a
+              href="./shawl.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Shawal
+            </a>
+          </div>
+        </div>
+
+        <!-- Expandable Item -->
+        <div class="border-bottom">
+          <div
+            class="d-flex justify-content-between align-items-center p-3"
+            data-bs-toggle="collapse"
+            data-bs-target="#westernMenu"
+          >
+            WESTERN
+            <span>+</span>
+          </div>
+
+          <div class="collapse ps-4 pb-2" id="westernMenu">
+            <a
+              href="./shirt.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Shirts
+            </a>
+            <a
+              href="./paint.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Pants
+            </a>
+            <a
+              href="./suit.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Suits
+            </a>
+            <a
+              href="./trouser.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Trousers
+            </a>
+            <a
+              href="./sweartshirt.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Sweetshirts
+            </a>
+            <a
+              href="./hoddies.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Hoddies
+            </a>
+            <a
+              href="./tracksuit.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Track Suits
+            </a>
+
+            <a
+              href="./men-ord.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Men co-ord sets
+            </a>
+
+            <a
+              href="./women-ord.html"
+              class="text-dark text-decoration-none d-block py-2 my-1"
+            >
+              Women co-ord sets
+            </a>
+          </div>
+        </div>
+        <!-- Simple Link -->
+        <div class="border-bottom p-3">SALE</div>
+        <!-- Bottom Options -->
+        <div class="p-3 border-top">
+          <div class="py-2">♡ Wishlist</div>
+          <div class="py-2">🔍 Search</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-section pt-5 pb-4">
+      <div class="container">
+        <div class="row align-items-start">
+          <!-- Logo -->
+          <div class="col-lg-3 col-md-6 mb-4 text-center text-lg-start">
+            <img
+              src="https://santoshkumar.pk/cdn/shop/files/logo-unscreen.gif?v=1737537484&width=200"
+              class="img-fluid footer-logo"
+              alt="logo"
+            />
+          </div>
+
+          <!-- Get in Touch -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="footer-title">GET IN TOUCH</h6>
+
+            <p class="footer-link">
+              📍 Flagship Store, MM Alam Rd, Block B2<br />
+              Block B 2 Gulberg III, Lahore, 54000
+            </p>
+
+            <p class="footer-link">✉ santoshkofficial2014@gmail.com</p>
+            <p class="footer-link">📞 +92300-1031034</p>
+          </div>
+
+          <!-- Help -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="footer-title">HELP</h6>
+
+            <a href="#" class="footer-link d-block">Privacy Policy</a>
+            <a href="#" class="footer-link d-block">Shipping Policy</a>
+            <a href="#" class="footer-link d-block">Return and Refund</a>
+            <a href="#" class="footer-link d-block">Contact Information</a>
+            <a href="#" class="footer-link d-block">Find Store</a>
+          </div>
+
+          <!-- Payment -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="footer-title">PAYMENT METHOD</h6>
+
+            <div class="d-flex gap-2 mb-3">
+              <img
+                src="https://raw.githubusercontent.com/activemerchant/payment_icons/refs/heads/master/app/assets/images/payment_icons/visa.svg"
+                class="pay-img"
+              />
+              <img
+                src="https://raw.githubusercontent.com/activemerchant/payment_icons/refs/heads/master/app/assets/images/payment_icons/master.svg"
+                class="pay-img"
+              />
+            </div>
+
+            <!-- Social -->
+            <div class="d-flex gap-3">
+              <i class="bi bi-facebook social-icon"></i>
+              <i class="bi bi-instagram social-icon"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <a href="https://wa.me/923001031034" class="wa-box" target="_blank">
+      <span class="wa-icon">
+        <i class="bi bi-whatsapp"></i>
+      </span>
+    </a>
+
+    <!-- ===== JS ===== -->
+
+    <script>
+      function setGrid(col) {
+        let items = document.querySelectorAll(".product-col");
+
+        items.forEach((el) => {
+          el.classList.remove("col-lg-6", "col-lg-4", "col-lg-3", "col-lg-2");
+
+          el.classList.add("col-lg-" + col);
+        });
+      }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  </body>
+</html>
